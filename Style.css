@@ -1,0 +1,57 @@
+.header{
+    text-align: center;
+    padding: 20px;
+    background-color:#ffffff ;
+    color: #8A7650;
+    font-size: 24px;
+}
+section{
+    margin: 20px;
+    padding: 20px;
+    background-color: #8E977D;
+    border-radius: 10px;
+}
+article{
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+img{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
+.skill_sec{
+    text-align: left;
+    margin: 20px;
+    padding: 20px;
+    background-color: #ECE7D1;
+    border-radius: 10px;
+}
+.links_sec{
+    text-align: left;
+    margin: 20px;
+    padding: 20px;
+    background-color: #DBCEA5;
+    border-radius: 10px;
+}
+.links_sec a{
+    color: #ffffff;
+    background-color: #8A7650;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 20px;
+    border-radius: 5px;
+}
+.links_sec a:hover{
+    background-color: #DBCEA5;
+    color: #ffffff;
+}
+.hobbies_sec{
+    text-align: left;
+    margin: 20px;
+    padding: 20px;
+    background-color: #C9B99E;
+    border-radius: 2px;
+}
